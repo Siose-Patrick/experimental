@@ -1,2 +1,3 @@
-# webpack-project-template
-Personally customized webpack project template featuring WebPack 5.
+# Experimenting
+This repo is a a personal project to learn optimization, industry standardize
+architecture, and immersive website.
