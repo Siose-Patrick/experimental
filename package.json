@@ -1,0 +1,48 @@
+{
+  "name": "immersive-website",
+  "version": "1.0.0",
+  "homepage": "https://github.com/Siose-Patrick/experimental#readme",
+  "bugs": {
+    "url": "https://github.com/Siose-Patrick/experimental/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Siose-Patrick/experimental.git"
+  },
+  "license": "ISC",
+  "author": "Patrick Joshua L. Sios-e",
+  "scripts": {
+    "build": "webpack --progress --config webpack.config.build.js",
+    "development": "webpack serve --progress --config webpack.config.development.js",
+    "start": "npm run development"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.6",
+    "@babel/preset-env": "^7.28.6",
+    "babel-loader": "^10.0.0",
+    "clean-webpack-plugin": "^4.0.0",
+    "copy-webpack-plugin": "^13.0.1",
+    "css-loader": "^7.1.2",
+    "eslint": "^8.57.1",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-n": "^16.6.2",
+    "eslint-plugin-promise": "^6.6.0",
+    "eslint-webpack-plugin": "^5.0.2",
+    "file-loader": "^6.2.0",
+    "glslify-loader": "^2.0.0",
+    "image-minimizer-webpack-plugin": "^4.1.4",
+    "imagemin": "^9.0.1",
+    "mini-css-extract-plugin": "^2.10.0",
+    "postcss-loader": "^8.2.0",
+    "raw-loader": "^4.0.2",
+    "sass": "^1.97.2",
+    "sass-loader": "^16.0.6",
+    "sharp": "^0.34.5",
+    "terser-webpack-plugin": "^5.3.16",
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.3",
+    "webpack-merge": "^6.0.1"
+  }
+}
